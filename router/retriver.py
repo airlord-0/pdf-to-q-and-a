@@ -32,6 +32,7 @@ def context_generator (user_question) :
         print(f"Score: {match['score']}")       # Similarity score
         print(f"Text: {match['metadata']['text']}")
         context.append(match['metadata']['text'])
+    
     promtp =f"""
         You are a PDF question-answering assistant.
     Use the provided context to answer the user's question.
@@ -42,4 +43,9 @@ def context_generator (user_question) :
     Answer the question using the context above.
     If the answer cannot be found in the context, say that the information is not available in the document. if user says hi, greet warmly and let them what you can do for them
     """
+
+
+    
+
+
     return promtp

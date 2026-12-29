@@ -92,9 +92,14 @@ def questions(request):
             "answer": answer
         })
 
+
     except Exception as e:
         traceback.print_exc()
         return JsonResponse({
             "error": str(e),
             "answer": f"Error answering question: {str(e)}"
         }, status=500)
+
+    print("**********here are the relevant chunks dictionary *********")
+    relavant_chunks = {prompt : units}
+    print(relavant_chunks)
